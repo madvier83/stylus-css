@@ -1,5 +1,152 @@
-/* 1. Override YouTube's core theme variables globally */
-:root, html[dark], [dark], html, body, ytd-app {
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap');
+
+*,
+*::before,
+*::after,
+button,
+[role="button"],
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+.button,
+.button-primary,
+.button-secondary,
+.button-small,
+.join-btn,
+button[class*="button"],
+a[class*="button"],
+button.rpl-cab,
+[class*="button-"],
+iframe[name="account"],
+iframe[name="account"] *,
+.gb_d,
+.gb_Ba,
+.gb_Ha,
+.gb_Ia,
+.gb_Ka {
+    border-radius: 0px !important;
+    --button-border-radius: 0px !important;
+    clip-path: none !important;
+    -webkit-clip-path: none !important;
+}
+
+#voice-search-button,
+.ytSearchboxComponentVoiceSearchButton,
+ytd-masthead #buttons ytd-button-renderer:has(button[aria-label="Create"]),
+ytd-masthead #buttons ytd-button-renderer:has(button[aria-label="Buat"]),
+ytd-topbar-menu-button-renderer:has(button[aria-label="Create"]),
+ytd-topbar-menu-button-renderer:has(button[aria-label="Buat"]),
+ytd-menu-renderer yt-button-view-model:has(button[aria-label="Ask"]),
+ytd-menu-renderer yt-button-view-model:has(button[aria-label="Tanya"]),
+ytd-menu-renderer button[aria-label="Ask"],
+ytd-menu-renderer button[aria-label="Tanya"],
+#flexible-item-buttons yt-button-view-model:has(button[aria-label*="Ask"]),
+#flexible-item-buttons yt-button-view-model:has(button[aria-label*="Tanya"]) {
+    display: none !important;
+}
+
+.ytSpecTouchFeedbackShapeFill,
+.ytSpecTouchFeedbackShapeStroke,
+yt-touch-feedback-shape .yt-spec-touch-feedback-shape__fill,
+yt-touch-feedback-shape .yt-spec-touch-feedback-shape__stroke {
+    background: #1a1a1a !important;
+    background-color: #1a1a1a !important;
+    background-image: none !important;
+    border-color: #1a1a1a !important;
+    opacity: 0.35 !important;
+}
+
+svg mask circle,
+svg[width="48"] mask circle,
+svg[height="48"] mask circle,
+svg[width="40"] mask circle,
+svg[height="40"] mask circle,
+.x1qjc9v5.x1q0q8m5.x1qhh985 svg mask circle {
+    r: 100% !important;
+    cx: 0 !important;
+    cy: 0 !important;
+}
+
+svg[width="48"] g[stroke],
+svg[height="48"] g[stroke],
+svg[width="40"] g[stroke],
+svg[height="40"] g[stroke],
+div:has(> canvas[style*="position: absolute"]) > canvas,
+canvas.x1upo8f9.xpdipgo.x87ps6o {
+    display: none !important;
+}
+
+body,
+p,
+a,
+span,
+div,
+li,
+ul,
+ol,
+td,
+th,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+label,
+button,
+input,
+textarea,
+select,
+[role="textbox"],
+[role="searchbox"],
+[contenteditable="true"],
+yt-formatted-string,
+.ytSearchboxComponentInput {
+    font-family: "JetBrains Mono", "Noto Sans JP", "Noto Sans KR", "Roboto Mono", monospace !important;
+}
+
+[class*="icon"],
+[class*="Icon"],
+.material-icons,
+.material-symbols-outlined,
+svg,
+svg * {
+    font-family: inherit;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="hidden"]),
+textarea,
+select,
+[role="textbox"],
+[role="searchbox"],
+[contenteditable="true"],
+.ytSearchboxComponentInputBox,
+.ytSearchboxComponentInputBoxDark,
+.ytSearchboxComponentSearchButton,
+.ytSearchboxComponentSearchButtonDark,
+[data-testid="search-input"],
+[data-testid="SearchBox_Search_Input"],
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="hidden"]):focus,
+textarea:focus,
+select:focus,
+[role="textbox"]:focus,
+[role="searchbox"]:focus,
+[contenteditable="true"]:focus {
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+:root,
+html[dark],
+[dark],
+html,
+body,
+ytd-app,
+#app,
+shreddit-app,
+shreddit-join-button,
+faceplate-tracker {
     --yt-spec-base-background: #000000 !important;
     --yt-spec-raised-background: #000000 !important;
     --yt-spec-menu-background: #000000 !important;
@@ -12,10 +159,52 @@
     --ytd-searchbox-background: #000000 !important;
     --ytd-searchbox-legacy-button-color: #000000 !important;
     --ytd-searchbox-legacy-button-focus-color: #111111 !important;
-    --ytd-searchbox-legacy-border-color: #222222 !important;
+    --ytd-searchbox-legacy-border-color: transparent !important;
+    --ig-primary-background: 0, 0, 0 !important;
+    --ig-secondary-background: 0, 0, 0 !important;
+    --ig-elevated-background: 0, 0, 0 !important;
+    --ig-highlight-background: 18, 18, 18 !important;
+    --color-neutral-background: #000000 !important;
+    --color-neutral-background-weak: #000000 !important;
+    --color-neutral-background-medium: #000000 !important;
+    --color-neutral-background-strong: #000000 !important;
+    --color-neutral-background-selected: #0a0a0a !important;
+    --color-neutral-background-hover: #141414 !important;
+    --shreddit-content-background: #000000 !important;
+    --color-ui-canvas: #000000 !important;
+    --color-tone-7: #000000 !important;
+    --button-border-radius: 0px !important;
+    --radius-full: 0px !important;
+    --radius-pill: 0px !important;
+    --radius-lg: 0px !important;
+    --radius-md: 0px !important;
+    --radius-sm: 0px !important;
+    --radius-xs: 0px !important;
+    --background: #000000 !important;
+    --charcoal-background1: #000000 !important;
+    --charcoal-background2: #0a0a0a !important;
+    --app-background: #000000 !important;
+    --app-background-deeper: #000000 !important;
+    --background-default: #000000 !important;
+    --background-default-hover: #121212 !important;
+    --background-default-active: #1a1a1a !important;
+    --panel-background: #000000 !important;
+    --panel-background-deeper: #000000 !important;
+    --panel-header-background: #000000 !important;
+    --conversation-panel-background: #050505 !important;
+    --compose-input-background: #0f0f0f !important;
+    --rich-text-panel-background: #000000 !important;
+    --incoming-background: #121212 !important;
+    --outgoing-background: #002b22 !important;
+    --search-container-background: #000000 !important;
+    --search-input-background: #0d0d0d !important;
+    --search-input-container-background: #000000 !important;
+    --filters-container-background: #000000 !important;
+    --filters-item-background: #0d0d0d !important;
+    --font-family-system: "JetBrains Mono", "Noto Sans JP", "Noto Sans KR", "Roboto Mono", monospace !important;
+    --font-family-system-prism: "JetBrains Mono", "Noto Sans JP", "Noto Sans KR", "Roboto Mono", monospace !important;
 }
 
-/* 2. Catch ALL ytSearchboxComponent elements & dark variants */
 [class*="ytSearchboxComponent"],
 .ytSearchboxComponentSearchButton,
 .ytSearchboxComponentSearchButtonDark,
@@ -28,10 +217,10 @@
 .ytSearchboxComponentClearButtonDark {
     background-color: #000000 !important;
     background: #000000 !important;
-    border-color: #222222 !important;
+    border: none !important;
+    border-color: transparent !important;
 }
 
-/* 3. Remove translucent blur/frosted glass on top bar & chips */
 #background.ytd-masthead,
 #frosted-glass,
 ytd-masthead,
@@ -43,7 +232,22 @@ yt-chip-cloud-chip-renderer[chip-style="STYLE_DEFAULT"] #chip-container.yt-chip-
     -webkit-backdrop-filter: none !important;
 }
 
-/* 4. Force pure black on sidebars, popups, dropdowns, and video containers */
+#description.ytd-watch-metadata,
+#description-inner.ytd-watch-metadata,
+#description.item.style-scope.ytd-watch-metadata,
+ytd-watch-metadata #description.item,
+ytd-watch-metadata #bottom-row #description {
+    background-color: #121212 !important;
+    background: #121212 !important;
+}
+
+#description.ytd-watch-metadata:hover,
+#description.item.style-scope.ytd-watch-metadata:hover,
+ytd-watch-metadata #description.item:hover {
+    background-color: #1a1a1a !important;
+    background: #1a1a1a !important;
+}
+
 body,
 ytd-app,
 #guide-content,
@@ -55,20 +259,110 @@ ytd-page-manager,
 #primary,
 #secondary,
 ytd-multi-page-menu-renderer,
+ytd-multi-page-menu-renderer.style-scope,
+ytd-multi-page-menu-renderer #header,
+ytd-multi-page-menu-renderer #container,
+ytd-multi-page-menu-renderer #sections,
+ytd-multi-page-menu-renderer #submenu,
+yt-multi-page-menu-section-renderer,
+ytd-active-account-header-renderer,
+ytd-compact-link-renderer,
+ytd-toggle-theme-compact-link-renderer,
+ytd-notification-renderer,
+tp-yt-paper-item.ytd-compact-link-renderer,
+tp-yt-paper-item.ytd-toggle-theme-compact-link-renderer,
 tp-yt-paper-dialog,
 tp-yt-iron-dropdown,
 ytd-popup-container,
-#description.ytd-watch-metadata,
 ytd-comments,
-ytd-watch-flexy {
+ytd-watch-flexy,
+body[style*="background-color: rgb(21, 32, 43)"],
+body[style*="background-color: rgb(0, 0, 0)"],
+#react-root,
+[data-testid="primaryColumn"],
+[data-testid="sidebarColumn"],
+[data-testid="TopNavBar"],
+div[style*="background-color: rgb(21, 32, 43)"],
+div[style*="background-color: rgb(22, 24, 28)"],
+div[style*="background-color: rgb(30, 39, 50)"],
+div[style*="background-color: rgba(21, 32, 43"],
+div[style*="background-color: rgba(0, 0, 0"],
+shreddit-app,
+reddit-header-large,
+reddit-sidebar-nav,
+#left-sidebar-container,
+#right-sidebar-container,
+shreddit-post,
+faceplate-tracker,
+[slot="credit-bar"],
+aside,
+.subgrid-container,
+.grid-container,
+main.main,
+#main-content,
+shreddit-feed,
+community-highlight-carousel,
+recent-posts,
+[class*="bg-[color:var(--shreddit-content-background)]"],
+div.block.px-md.mt-sm,
+div[style*="rgb(var(--ig-primary-background))"],
+div[style*="rgb(var(--ig-secondary-background))"],
+div[style*="rgb(var(--ig-elevated-background))"],
+section > main,
+nav[role="navigation"],
+div[role="dialog"],
+.x78zum5.x1n2onr6.xdt5ytf.x5yr21d.x6ikm8r.x10wlt62.x1280gxy,
+.x78zum5.x1n2onr6.xdt5ytf.x5yr21d.x6ikm8r.x10wlt62.x1280gxy > div,
+#side > div:first-child,
+#side div[role="textbox"],
+[data-testid="chat-list-search-container"],
+[data-testid="search-input"],
+iframe[name="account"],
+iframe[name="account"] *,
+.gb_d,
+.gb_Ba,
+.gb_Ha,
+.gb_Ia,
+.gb_Ka {
     background-color: #000000 !important;
     background: #000000 !important;
 }
 
-/* 5. Keep input text and search button icon white */
+#scrim.tp-yt-app-drawer,
+tp-yt-app-drawer #scrim,
+#scrim.style-scope.tp-yt-app-drawer {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    background: rgba(0, 0, 0, 0.5) !important;
+}
+
+ytd-compact-link-renderer:hover,
+ytd-toggle-theme-compact-link-renderer:hover,
+ytd-notification-renderer:hover,
+tp-yt-paper-item.ytd-compact-link-renderer:hover {
+    background-color: #141414 !important;
+}
+
 .ytSearchboxComponentInput,
 input#search,
 .ytSearchboxComponentSearchButton svg {
     color: #ffffff !important;
     fill: #ffffff !important;
+}
+
+#app,
+#main,
+#side,
+#pane-side,
+header,
+footer,
+[data-testid="conversation-panel-wrapper"],
+[data-testid="chat-list"],
+[data-testid="cell-frame-container"] {
+    background-color: #050505 !important;
+}
+
+[data-asset-chat-background-dark],
+[data-asset-chat-background-light] {
+    opacity: 0.08 !important;
+    background-color: #000000 !important;
 }
