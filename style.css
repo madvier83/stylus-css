@@ -1,0 +1,74 @@
+/* 1. Override YouTube's core theme variables globally */
+:root, html[dark], [dark], html, body, ytd-app {
+    --yt-spec-base-background: #000000 !important;
+    --yt-spec-raised-background: #000000 !important;
+    --yt-spec-menu-background: #000000 !important;
+    --yt-spec-additive-background: #0a0a0a !important;
+    --yt-spec-badge-chip-background: #0a0a0a !important;
+    --yt-spec-button-chip-background-hover: #1a1a1a !important;
+    --yt-spec-general-background-a: #000000 !important;
+    --yt-spec-general-background-b: #000000 !important;
+    --yt-spec-general-background-c: #000000 !important;
+    --ytd-searchbox-background: #000000 !important;
+    --ytd-searchbox-legacy-button-color: #000000 !important;
+    --ytd-searchbox-legacy-button-focus-color: #111111 !important;
+    --ytd-searchbox-legacy-border-color: #222222 !important;
+}
+
+/* 2. Catch ALL ytSearchboxComponent elements & dark variants */
+[class*="ytSearchboxComponent"],
+.ytSearchboxComponentSearchButton,
+.ytSearchboxComponentSearchButtonDark,
+.ytSearchboxComponentInputBox,
+.ytSearchboxComponentInputBoxDark,
+.ytSearchboxComponentHost,
+.ytSearchboxComponentSuggestionsContainer,
+.ytSearchboxComponentSuggestionsContainerDark,
+.ytSearchboxComponentClearButton,
+.ytSearchboxComponentClearButtonDark {
+    background-color: #000000 !important;
+    background: #000000 !important;
+    border-color: #222222 !important;
+}
+
+/* 3. Remove translucent blur/frosted glass on top bar & chips */
+#background.ytd-masthead,
+#frosted-glass,
+ytd-masthead,
+#chips-wrapper.ytd-feed-filter-chip-bar-renderer,
+yt-chip-cloud-chip-renderer[chip-style="STYLE_DEFAULT"] #chip-container.yt-chip-cloud-chip-renderer {
+    background-color: #000000 !important;
+    background: #000000 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+/* 4. Force pure black on sidebars, popups, dropdowns, and video containers */
+body,
+ytd-app,
+#guide-content,
+tp-yt-app-drawer,
+#contentContainer,
+ytd-mini-guide-renderer,
+ytd-mini-guide-entry-renderer,
+ytd-page-manager,
+#primary,
+#secondary,
+ytd-multi-page-menu-renderer,
+tp-yt-paper-dialog,
+tp-yt-iron-dropdown,
+ytd-popup-container,
+#description.ytd-watch-metadata,
+ytd-comments,
+ytd-watch-flexy {
+    background-color: #000000 !important;
+    background: #000000 !important;
+}
+
+/* 5. Keep input text and search button icon white */
+.ytSearchboxComponentInput,
+input#search,
+.ytSearchboxComponentSearchButton svg {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+}
